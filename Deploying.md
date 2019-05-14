@@ -1,0 +1,1 @@
+cox-chapi uses Travis CI to deploy to NPM. To deploy a new version of the package to npm, run `npm version <major|minor|patch>` on a new branch and merge it to master. Travis will automatically publish to NPM so long as the merged branch has a new tag and an updated version number in package.json, which it will if you ran `npm version <major|minor|patch>`
